@@ -6,7 +6,7 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "@google-cloud/storage": "~7.21.0",
+    "@google-cloud/storage": "~9.0.0",
     "express": "~5.2.1",
     "google-auth-library": "~10.7.0"
   }
