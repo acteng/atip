@@ -25,7 +25,7 @@ These are some resources to learn languages and libraries used in this repo. Fee
 - TypeScript
   - [Docs based on your background](https://www.typescriptlang.org/docs/)
 - Svelte
-  - [Tutorial](https://svelte.dev/tutorial/basics)
+  - [Tutorial](https://svelte.dev/tutorial/svelte/welcome-to-svelte)
   - [Examples](https://svelte.dev/examples/hello-world)
   - [Deep dive on reactivity](https://blog.thoughtspile.tech/2023/04/22/svelte-state/)
 - MapLibre
